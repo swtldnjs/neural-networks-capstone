@@ -7,7 +7,7 @@ A 25-page undergraduate paper that builds a neural network from first principles
 
 ## Paper
 
-[Capstone_Paper_Siwon_Song.pdf](Song_2023_Neural_Networks.pdf)
+[Capstone_Paper_Siwon_Song.pdf](Capstone_Paper_Siwon_Song.pdf)
 
 | Section | Content |
 |---|---|
@@ -37,7 +37,31 @@ Final outputs for (0,0), (0,1), (1,0), (1,1): **0.035, 0.984, 0.984, 0.014** (ta
 
 ## Code
 
-The training results were produced with a Java implementation written for the course; the code is not included.
+The Java code is in [`Capstone_MLP_Java_recovered/`](Capstone_MLP_Java_recovered/). It was recovered in 2026 from the IntelliJ IDEA local history on the laptop used for the course, because the original project folder had been deleted. The files are unchanged from 2023.
+
+| Path | What it is |
+|---|---|
+| `MoreLayer/src/MLP.java` | **The version that produced the results above.** Despite its name, it has one hidden layer (2-2-1). |
+| `XOR_Scratch/src/MLP.java` | A batch variant that averages the four gradients before each step. Its output stays at 0.5, so it does not learn XOR. |
+| `MLP_Scratch/src/MLP.java` | An earlier variant that draws the inputs at random. |
+| `버전기록/` | 236 earlier saves from 2023-05-10 to 2023-05-16, named by save time ("버전기록" means "version history"). |
+| `README.txt` | A recovery note written in 2026, in Korean. It is not part of the 2023 code. |
+
+To run the version used in the paper (any recent JDK):
+
+```bash
+cd Capstone_MLP_Java_recovered/MoreLayer/src
+javac MLP.java
+java MLP | tail -n 3
+```
+
+Re-running it with OpenJDK 27 in December 2026 reproduces the paper's numbers:
+
+- Before the first update: MSE 0.2623 (errors 0.25, 0.1461, 0.1770, 0.4761 for the four inputs)
+- After 400 updates: MSE 0.2503
+- After 19,999 updates: MSE 0.00048 (errors 0.0012, 0.0003, 0.0003, 0.0002)
+
+The program prints the MSE before each update. So the paper's "1" row is the starting error, and the 0.2547 in the "40" row is the value printed after 36 updates.
 
 ## Notes (2026)
 
