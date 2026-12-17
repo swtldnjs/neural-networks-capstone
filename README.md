@@ -39,20 +39,11 @@ Final outputs for (0,0), (0,1), (1,0), (1,1): **0.035, 0.984, 0.984, 0.014** (ta
 
 ## Code
 
-The Java code is in [`Capstone_MLP_Java_recovered/`](Capstone_MLP_Java_recovered/).
+The Java code is in [`MLP.java`](MLP.java).
 
-| Path | What it is |
-|---|---|
-| `MoreLayer/src/MLP.java` | **The version that produced the results above.** Despite its name, it has one hidden layer (2-2-1). |
-| `XOR_Scratch/src/MLP.java` | A batch variant that averages the four gradients before each step. Its output stays at 0.5, so it does not learn XOR. |
-| `MLP_Scratch/src/MLP.java` | An earlier variant that draws the inputs at random. |
-| `버전기록/` | 236 earlier saves from 2023-05-10 to 2023-05-16, named by save time ("버전기록" means "version history"). |
-| `README.txt` | A recovery note written in 2026, in Korean. It is not part of the 2023 code. |
-
-To run the version used in the paper (any recent JDK):
+To run it (any recent JDK):
 
 ```bash
-cd Capstone_MLP_Java_recovered/MoreLayer/src
 javac MLP.java
 java MLP | tail -n 3
 ```
