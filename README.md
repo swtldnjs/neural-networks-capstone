@@ -1,2 +1,51 @@
-# neural-networks-capstone
-Mathematics capstone (UW–Superior, Spring 2023), supervised by Dr. Josh Stangle: why a perceptron can't solve XOR, how an MLP can, and backpropagation derived by hand and trained from scratch.
+# Neural Networks: Mathematics Capstone
+
+**Siwon Song** · Mathematics Capstone (MATH 498), University of Wisconsin–Superior · Spring 2023
+<-- Advisor: Dr. Josh Stangle -->
+
+A 25-page undergraduate paper that builds a neural network from first principles. It shows why a single-layer perceptron cannot solve XOR, how a multilayer perceptron can, and how backpropagation trains one. The derivation is worked by hand and then checked by training the network in code(Java).
+
+## Paper
+
+[Song_2023_Neural_Networks.pdf](Song_2023_Neural_Networks.pdf)
+
+| Section | Content |
+|---|---|
+| 1. Introduction | Neural networks as function approximations |
+| 2. Perceptron | Definition, and a proof by cases that a single-layer perceptron cannot represent XOR (Theorem 2.4, following Géron) |  
+| 3. Multilayer Perceptron | Proof that an MLP can represent XOR (Theorem 3.3) |
+| 4. How to Train an MLP | Backpropagation derived with the chain rule, the first update step computed by hand, and training results |
+| 5. Applications | Image classification and AlphaGo Zero |
+
+## Setup (Section 4)
+
+- Network: 2 inputs → 2 hidden ReLU units → 1 sigmoid output
+- Loss: mean squared error (MSE)
+- Optimizer: stochastic gradient descent, learning rate η = 0.1
+- Inputs presented in a fixed order: (0,0), (0,1), (1,0), (1,1)
+
+## Results
+
+| Updates | MSE |
+|---:|---:|
+| 1 | 0.2623 |
+| 40 | 0.2547 |
+| 400 | 0.2503 |
+| 20,000 | **0.0005** |
+
+Final outputs for (0,0), (0,1), (1,0), (1,1): **0.035, 0.984, 0.984, 0.014** (targets 0, 1, 1, 0).
+
+## Code
+
+The training results were produced with a Java implementation written for the course; the code is not included.
+
+## Notes (2026)
+
+- **Uploaded in 2026.** Only typos were fixed. The content is unchanged from 2023.
+- **Terminology:** the paper calls each single-example update an "epoch." In standard usage, 20,000 such updates are 5,000 epochs (passes over the four XOR inputs).
+- **Errata:** Section 5 says image classifiers have 2–3 hidden layers. Modern convolutional networks typically have dozens to hundreds of layers.
+
+## References
+
+1. A. Géron, *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow*, 2nd ed., O'Reilly, 2019.
+2. M. Mazur, "A Step by Step Backpropagation Example," 2015.
