@@ -1,13 +1,13 @@
 # Neural Networks: Mathematics Capstone
 
 **Siwon Song** · Mathematics Capstone (MATH 498), University of Wisconsin–Superior · Spring 2023
-<-- Advisor: Dr. Josh Stangle -->
+Supervised by Dr. Josh Stangle.
 
 A 25-page undergraduate paper that builds a neural network from first principles. It shows why a single-layer perceptron cannot solve XOR, how a multilayer perceptron can, and how backpropagation trains one. The derivation is worked by hand and then checked by training the network in code(Java).
 
 ## Paper
 
-[Song_2023_Neural_Networks.pdf](Song_2023_Neural_Networks.pdf)
+[Capstone_Paper_Siwon_Song.pdf](Song_2023_Neural_Networks.pdf)
 
 | Section | Content |
 |---|---|
