@@ -9,6 +9,8 @@ A 25-page undergraduate paper that builds a neural network from first principles
 
 [Capstone_Paper_Siwon_Song.pdf](Capstone_Paper_Siwon_Song.pdf)
 
+Presentation slides: [Capstone.pptx](Capstone.pptx) (29 slides, May 2023). GitHub does not preview .pptx files, so download the file to view it.
+
 | Section | Content |
 |---|---|
 | 1. Introduction | Neural networks as function approximations |
