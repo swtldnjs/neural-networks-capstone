@@ -48,14 +48,6 @@ javac MLP.java
 java MLP | tail -n 3
 ```
 
-Re-running it with OpenJDK 27 in December 2026 reproduces the paper's numbers:
-
-- Before the first update: MSE 0.2623 (errors 0.25, 0.1461, 0.1770, 0.4761 for the four inputs)
-- After 400 updates: MSE 0.2503
-- After 19,999 updates: MSE 0.00048 (errors 0.0012, 0.0003, 0.0003, 0.0002)
-
-The program prints the MSE before each update. So the paper's "1" row is the starting error, and the 0.2547 in the "40" row is the value printed after 36 updates.
-
 ## Notes (2026)
 
 - **Uploaded in 2026.** Only typos were fixed. The content is unchanged from 2023.
