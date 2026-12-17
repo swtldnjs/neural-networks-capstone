@@ -48,6 +48,8 @@ javac MLP.java
 java MLP | tail -n 3
 ```
 
+`ETotal` in the output is the sum of the four inputs' squared errors in the last pass, so divide it by 4 to get the MSE in the Results table (0.0019 / 4 ≈ 0.0005).
+
 ## Notes (2026)
 
 - **Uploaded in 2026.** Only typos were fixed. The content is unchanged from 2023.
