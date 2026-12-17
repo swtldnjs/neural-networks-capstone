@@ -39,7 +39,7 @@ Final outputs for (0,0), (0,1), (1,0), (1,1): **0.035, 0.984, 0.984, 0.014** (ta
 
 ## Code
 
-The Java code is in [`Capstone_MLP_Java_recovered/`](Capstone_MLP_Java_recovered/). It was recovered in 2026 from the IntelliJ IDEA local history on the laptop used for the course, because the original project folder had been deleted. The files are unchanged from 2023.
+The Java code is in [`Capstone_MLP_Java_recovered/`](Capstone_MLP_Java_recovered/).
 
 | Path | What it is |
 |---|---|
